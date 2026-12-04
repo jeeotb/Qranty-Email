@@ -1,0 +1,32 @@
+{
+  "_ghi_chu": "Giá, hạn mức và kênh liên hệ nằm ở đây. Sửa file này rồi chạy: python3 build.py để dựng lại toàn bộ HTML. Các điểm đã được Hưng chốt ngày 04/12/2026 (xem README).",
+  "logo_url": "https://qranty.com/images/email/qranty-logo.png",
+  "logo_url_ghi_chu": "CHỜ UPLOAD: file assets/qranty-logo.png (PNG nền trong suốt, dựng từ logo ngang chính thức fonts/qranty-logo.svg trên qranty.com) cần được đặt lên URL này trước khi gửi thật. Gmail không hiển thị SVG nên không dùng trực tiếp file .svg.",
+  "logo_width": 160,
+  "brand": {"primary": "#2563EB", "primary_hover": "#1D4ED8", "primary_dark": "#1E3A8A", "warning": "#F59E0B", "error": "#EF4444"},
+  "gia": {
+    "startup": "199.000đ/tháng",
+    "plus": "250.000đ/tháng",
+    "startup_moi_ngay": "6.600đ",
+    "_ghi_chu": "Hưng chốt 04/12/2026: hiển thị giá theo tháng (chưa VAT), khớp qranty.com. startup_moi_ngay = 199.000đ / 30 ngày ≈ 6.600đ."
+  },
+  "han_muc": {
+    "free_danh_muc": "30", "free_san_pham": "100", "free_hoa_don": "30", "free_phieu_sua": "10",
+    "startup_danh_muc": "100", "startup_san_pham": "1.000", "startup_tai_khoan": "3",
+    "plus_san_pham": "5.000", "plus_tai_khoan": "5",
+    "_ghi_chu": "Hưng chốt: giữ Startup sửa chữa 'không giới hạn' như tài liệu."
+  },
+  "lien_he": {
+    "zalo_oa_url": "https://zalo.me/1762692534945162445",
+    "zalo_hau_url": "https://zalo.me/0917314687",
+    "hau_phone": "0917314687",
+    "email_ho_tro": "quara@qranty.com",
+    "reply_to": "quara@qranty.com",
+    "_ghi_chu": "Hưng chốt: giữ Zalo OA, Hậu 0917314687, quara@qranty.com như tài liệu."
+  },
+  "utm": {
+    "mau": "utm_source=email&utm_medium=lifecycle&utm_campaign={{email_key}}",
+    "ghi_chu_noi": "Ký tự nối trước chuỗi UTM cho từng link: '?' nếu link chưa có query, '&' nếu link đã có query (token).",
+    "noi": {"link_dang_nhap": "?", "link_cai_dat": "?", "link_xac_thuc": "&", "zalo": "?"}
+  }
+}
