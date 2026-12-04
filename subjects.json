@@ -1,7 +1,7 @@
 {
   "v1": {
     "file": "v1-xac-thuc.html",
-    "tieu_de": "{{ten}} ơi, còn 1 bước để mở cửa hàng {{cua_hang}} trên Qranty",
+    "tieu_de": "{{name}} ơi, còn 1 bước để mở cửa hàng {{shop}} trên Qranty",
     "preheader": "Xác thực email trong 1 phút để bắt đầu tạo bảo hành điện tử.",
     "luong": "V",
     "ten": "V1 - Còn 1 bước để mở cửa hàng",
@@ -17,7 +17,7 @@
   },
   "a1": {
     "file": "a1-chao-mung.html",
-    "tieu_de": "Chào mừng {{cua_hang}} đến với Qranty - bắt đầu trong 3 bước",
+    "tieu_de": "Chào mừng {{shop}} đến với Qranty - bắt đầu trong 3 bước",
     "preheader": "Từ phiếu bảo hành giấy sang bảo hành điện tử bằng mã QR.",
     "luong": "A",
     "ten": "A1 - Chào mừng",
@@ -49,7 +49,7 @@
   },
   "a5": {
     "file": "a5-khach-dau-tien.html",
-    "tieu_de": "Khách hàng đầu tiên vừa tự kích hoạt bảo hành tại {{cua_hang}}",
+    "tieu_de": "Khách hàng đầu tiên vừa tự kích hoạt bảo hành tại {{shop}}",
     "preheader": "Bước tiếp theo: gửi tin xác nhận qua Zalo cho khách.",
     "luong": "A",
     "ten": "A5 - Khách đầu tiên tự kích hoạt bảo hành",
@@ -57,7 +57,7 @@
   },
   "a6": {
     "file": "a6-dung-thu.html",
-    "tieu_de": "Gói Free của {{cua_hang}} còn 2 công cụ chưa dùng tới",
+    "tieu_de": "Gói Free của {{shop}} còn 2 công cụ chưa dùng tới",
     "preheader": "30 hóa đơn bán hàng và 10 phiếu sửa chữa để thử miễn phí.",
     "luong": "A",
     "ten": "A6 - Dùng thử Bán hàng và Sửa chữa (chưa dùng cả hai)",
@@ -65,7 +65,7 @@
   },
   "a6b": {
     "file": "a6b-gioi-thieu-sua-chua.html",
-    "tieu_de": "{{cua_hang}} đã lập {{so_hoa_don}} hóa đơn - thử luôn Sửa chữa",
+    "tieu_de": "{{shop}} đã lập {{so_hoa_don}} hóa đơn - thử luôn Sửa chữa",
     "preheader": "10 phiếu sửa chữa miễn phí trong gói Free.",
     "luong": "A",
     "ten": "A6b - Đã dùng Bán hàng, giới thiệu Sửa chữa",
@@ -73,7 +73,7 @@
   },
   "a6c": {
     "file": "a6c-gioi-thieu-ban-hang.html",
-    "tieu_de": "{{cua_hang}} đã tiếp nhận {{so_phieu_sua}} máy sửa - thử luôn Bán hàng",
+    "tieu_de": "{{shop}} đã tiếp nhận {{so_phieu_sua}} máy sửa - thử luôn Bán hàng",
     "preheader": "30 hóa đơn miễn phí, kích hoạt bảo hành ngay khi bán.",
     "luong": "A",
     "ten": "A6c - Đã dùng Sửa chữa, giới thiệu Bán hàng",
@@ -81,7 +81,7 @@
   },
   "b1": {
     "file": "b1-sap-cham-han-muc.html",
-    "tieu_de": "{{cua_hang}} đã dùng {{da_dung}}/{{han_muc}} {{don_vi}} của gói Free",
+    "tieu_de": "{{shop}} đã dùng {{da_dung}}/{{han_muc}} {{don_vi}} của gói Free",
     "preheader": "Còn {{con_lai}} {{don_vi}}. Xem cách nâng cấp trước khi bị gián đoạn.",
     "luong": "B",
     "ten": "B1 - Sắp chạm hạn mức",
@@ -89,7 +89,7 @@
   },
   "b2": {
     "file": "b2-cham-han-muc.html",
-    "tieu_de": "{{cua_hang}} đã dùng hết {{han_muc}} {{don_vi}} của gói Free",
+    "tieu_de": "{{shop}} đã dùng hết {{han_muc}} {{don_vi}} của gói Free",
     "preheader": "Dữ liệu vẫn an toàn. Nâng cấp để tạo thêm.",
     "luong": "B",
     "ten": "B2 - Đã chạm hạn mức",
@@ -97,7 +97,7 @@
   },
   "b3": {
     "file": "b3-sales-goi.html",
-    "tieu_de": "{{ten}}, Qranty có thể giúp gì để {{cua_hang}} tiếp tục?",
+    "tieu_de": "{{name}}, Qranty có thể giúp gì để {{shop}} tiếp tục?",
     "preheader": "Em gọi tư vấn 10 phút để chọn gói hợp với cửa hàng.",
     "luong": "B",
     "ten": "B3 - Sales gọi điện",
@@ -105,7 +105,7 @@
   },
   "c1": {
     "file": "c1-cho-ca-cua-hang.html",
-    "tieu_de": "{{cua_hang}} đang làm bảo hành một mình trên Qranty?",
+    "tieu_de": "{{shop}} đang làm bảo hành một mình trên Qranty?",
     "preheader": "Gói Startup cho thêm 2 nhân viên, phân quyền theo vai trò.",
     "luong": "C",
     "ten": "C1 - Cho cả cửa hàng cùng dùng Qranty (nhấn mạnh nhân viên)",
@@ -113,7 +113,7 @@
   },
   "c1-linh-kien": {
     "file": "c1-linh-kien.html",
-    "tieu_de": "{{cua_hang}} đã tiếp nhận {{so_phieu_sua}} máy sửa - quản lý linh kiện đi kèm",
+    "tieu_de": "{{shop}} đã tiếp nhận {{so_phieu_sua}} máy sửa - quản lý linh kiện đi kèm",
     "preheader": "Gói Startup cho thêm 2 nhân viên, phân quyền theo vai trò.",
     "luong": "C",
     "ten": "C1 - Biến thể cho cửa hàng đã dùng Sửa chữa (nhấn mạnh linh kiện)",
@@ -121,7 +121,7 @@
   },
   "d1-het-han": {
     "file": "d1-sap-het-han.html",
-    "tieu_de": "{{so_bh_sap_het_han}} bảo hành của {{cua_hang}} sắp hết hạn trong 30 ngày tới",
+    "tieu_de": "{{so_bh_sap_het_han}} bảo hành của {{shop}} sắp hết hạn trong 30 ngày tới",
     "preheader": "Cơ hội liên hệ lại khách: gia hạn, kiểm tra máy, hoặc giới thiệu sản phẩm mới.",
     "luong": "D",
     "ten": "D1 - Trường hợp 1: có bảo hành sắp hết hạn",
@@ -129,7 +129,7 @@
   },
   "d1-chua-kich-hoat": {
     "file": "d1-chua-kich-hoat.html",
-    "tieu_de": "{{so_chua_kich_hoat}} sản phẩm trong kho {{cua_hang}} chưa được kích hoạt bảo hành",
+    "tieu_de": "{{so_chua_kich_hoat}} sản phẩm trong kho {{shop}} chưa được kích hoạt bảo hành",
     "preheader": "Sản phẩm đã có mã QR, chỉ còn bước in và dán để khách kích hoạt.",
     "luong": "D",
     "ten": "D1 - Trường hợp 2: có sản phẩm chưa kích hoạt",
@@ -145,7 +145,7 @@
   },
   "d2": {
     "file": "d2-xin-phan-hoi.html",
-    "tieu_de": "{{ten}}, Qranty có chỗ nào chưa hợp với {{cua_hang}}?",
+    "tieu_de": "{{name}}, Qranty có chỗ nào chưa hợp với {{shop}}?",
     "preheader": "Một câu trả lời giúp đội ngũ Qranty làm tốt hơn.",
     "luong": "D",
     "ten": "D2 - Xin phản hồi",

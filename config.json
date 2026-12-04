@@ -18,8 +18,8 @@
   },
   "lien_he": {
     "zalo_oa_url": "https://zalo.me/1762692534945162445",
-    "zalo_hau_url": "https://zalo.me/0917314687",
-    "hau_phone": "0917314687",
+    "zalo_hau_url": "https://zalo.me/{{phone}}",
+    "hau_phone": "{{phone}}",
     "email_ho_tro": "quara@qranty.com",
     "reply_to": "quara@qranty.com",
     "_ghi_chu": "Hưng chốt: giữ Zalo OA, Hậu 0917314687, quara@qranty.com như tài liệu."

@@ -79,7 +79,7 @@ def render(e):
     if e['txn']:
         foot = (f'Email giao dịch từ Qranty. Cần hỗ trợ, trả lời email này hoặc gửi về <a href="mailto:{TOK["email_ho_tro"]}" style="color:#6B7280;text-decoration:underline;">{TOK["email_ho_tro"]}</a>.')
     else:
-        foot = (f'Anh/chị nhận email này vì {{{{cua_hang}}}} đang dùng gói Free của Qranty ({{{{subdomain}}}}.qranty.com). Cần hỗ trợ, trả lời email này hoặc gửi về <a href="mailto:{TOK["email_ho_tro"]}" style="color:#6B7280;text-decoration:underline;">{TOK["email_ho_tro"]}</a>.<br>'
+        foot = (f'Anh/chị nhận email này vì {{{{shop}}}} đang dùng gói Free của Qranty ({{{{subdomain}}}}.qranty.com). Cần hỗ trợ, trả lời email này hoặc gửi về <a href="mailto:{TOK["email_ho_tro"]}" style="color:#6B7280;text-decoration:underline;">{TOK["email_ho_tro"]}</a>.<br>'
                 f'<a href="{{{{link_huy_nhan}}}}" style="color:#6B7280;text-decoration:underline;">Hủy nhận email</a>')
     pre = esc(tok(e['pre']))
     return f'''<!DOCTYPE html>
@@ -126,7 +126,7 @@ img {{ border:0; outline:none; text-decoration:none; -ms-interpolation-mode:bicu
 </html>
 '''
 
-SAMPLE = {'ten': 'Anh Minh', 'cua_hang': 'Điện Máy Minh Phát', 'subdomain': 'minhphat', 'link_dang_nhap': 'https://minhphat.qranty.com/login',
+SAMPLE = {'name': 'Anh Minh', 'phone': '0917314687', 'shop': 'Điện Máy Minh Phát', 'subdomain': 'minhphat', 'link_dang_nhap': 'https://minhphat.qranty.com/login',
  'link_xac_thuc': 'https://minhphat.qranty.com/verify?token=mau', 'link_cai_dat': 'https://minhphat.qranty.com/settings', 'link_huy_nhan': 'https://qranty.com/huy-nhan?token=mau',
  'da_dung': '80', 'han_muc': '100', 'con_lai': '20', 'don_vi': 'sản phẩm', 'ten_module': 'Sản phẩm / Bảo hành', 'so_bao_hanh_kich_hoat': '12',
  'so_san_pham': '45', 'ten_san_pham': 'Tủ lạnh Inverter 300L', 'so_hoa_don': '8', 'so_phieu_sua': '5', 'so_ngay': '21', 'so_bh_sap_het_han': '7', 'so_chua_kich_hoat': '32'}

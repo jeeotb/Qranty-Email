@@ -27,7 +27,8 @@ URL logo nằm ở `logo_url` trong `config.json`, không gõ cứng trong email
 V1 `v1-xac-thuc`, V2 `v2-sap-bi-xoa`, A1 `a1-chao-mung`, A2 `a2-tao-danh-muc`, A3 `a3-nhap-kho`, A4 `a4-in-qr`, A5 `a5-khach-dau-tien`, A6 `a6-dung-thu`, A6b `a6b-gioi-thieu-sua-chua`, A6c `a6c-gioi-thieu-ban-hang`, B1 `b1-sap-cham-han-muc`, B2 `b2-cham-han-muc`, B3 `b3-sales-goi`, C1 `c1-cho-ca-cua-hang`, C1 biến thể linh kiện `c1-linh-kien`, D1-TH1 `d1-sap-het-han`, D1-TH2 `d1-chua-kich-hoat`, D1-TH3 `d1-meo`, D2 `d2-xin-phan-hoi`.
 
 ## Biến
-Giữ nguyên dạng `{{...}}`. Có trong tài liệu: ten, cua_hang, subdomain, link_dang_nhap, da_dung, han_muc, con_lai, so_bao_hanh_kich_hoat.
+Giữ nguyên dạng `{{...}}`. Có trong tài liệu: name, shop, subdomain, link_dang_nhap, da_dung, han_muc, con_lai, so_bao_hanh_kich_hoat.
+Đổi tên (QRA-41): `name` = họ tên chủ cửa hàng (trước là `ten`), `shop` = tên cửa hàng (trước là `cua_hang`), `phone` = số điện thoại/Zalo người liên hệ (mặc định 0917314687; dùng cho link `zalo.me/{{phone}}` và dòng ký tên B3). Dev tự thay giá trị khi gửi.
 Tài liệu dùng nhưng chưa khai báo: link_xac_thuc, link_cai_dat, so_san_pham, ten_san_pham, so_hoa_don, so_phieu_sua, don_vi, ten_module, so_ngay, so_bh_sap_het_han, so_chua_kich_hoat.
 DEV thêm: `link_huy_nhan` (chân trang email A-D). `email_key` được thay bằng mã thật lúc dựng (vd `a6b`, `d1-het-han`).
 
